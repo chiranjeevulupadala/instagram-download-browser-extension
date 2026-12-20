@@ -62,3 +62,8 @@ The source code is licensed under MIT. License is available [here](/LICENSE).
 ### Sponsor
 
 https://qaq.dad/sponsor
+
+### Installing on Mozilla Developer via File
+
+zip the contents of /dist/firefox/<inside directory> as firefox.zip. Not the firefox directory.
+Use install addon from file in addons installation options.
