@@ -61,7 +61,7 @@ function App() {
             <div className="github-bg"></div>
 
             <div className="settings">
-               <h2>Icon Settings</h2>
+               <h2>Icon Settings [NEW]</h2>
                <SettingItem
                   value={newTab}
                   setValue={setNewTab}

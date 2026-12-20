@@ -46,7 +46,7 @@ This project uses [pnpm](https://pnpm.io/) and [esbuild](https://esbuild.github.
 
 3. Build for Firefox:
    ```bash
-   pnpm run build:ff
+   pnpm run build:ff2
    ```
 
 To rebuild on every change, use `pnpm run dev:chrome` or `pnpm run dev:ff`.

@@ -78,5 +78,11 @@ export const getFilenameFromUrl = async ({ url, username, datetime, id, index, t
         filename = filename.substring(0, MAX_FILENAME_LENGTH);
     }
 
+    // Append index if provided (e.g. _1, _2)
+    // alert("INDEX VALUE : " + index);
+    if (index !== undefined) {
+        filename = `${filename}-${index}`;
+    }
+
     return filename;
 };
